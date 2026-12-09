@@ -65,28 +65,13 @@
               </td>
             </tr>
           </table>
-          </td>
-        </tr>
-        </table>
-        <table>
           <tr>
             <th><b>Algorithm</b></th>
             <td><a href="https://solved.ac/ele99612"><img src="http://mazassumnida.wtf/api/v2/generate_badge?boj=ele99612" alt="Solved.ac 프로필"></a></td>
           </tr>
+          </td>
+        </tr>
         </table>
-      </td>
-    </tr>
-    <tr>
-      <th>Git Animals</th>
-      <td>
-        <a href="https://www.gitanimals.org/">
-          <img
-            src="https://render.gitanimals.org/guilds/775577520078916569/draw"
-            width="600"
-            height="300"
-            alt="gitanimals"
-          />
-        </a>
       </td>
     </tr>
     <tr>
@@ -98,6 +83,19 @@
             width="600"
             height="355"
             alt="Contribution City"
+          />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <th>Git Animals</th>
+      <td>
+        <a href="https://www.gitanimals.org/">
+          <img
+            src="https://render.gitanimals.org/guilds/775577520078916569/draw"
+            width="600"
+            height="300"
+            alt="gitanimals"
           />
         </a>
       </td>
